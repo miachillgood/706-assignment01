@@ -1,0 +1,48 @@
+\documentclass[stu,12pt]{apa7} % stu=学生论文模式（双倍行距、1"边距、页眉仅页码）
+\usepackage[american]{babel}
+\usepackage{csquotes}           % 与 biblatex 配合，正确引号
+\usepackage{hyperref}           % 可点链接
+
+% ---- 论文基本信息（按需修改）----
+\title{Learning Reflection 1: Meaningful Work, Leisure, and Freedom}
+\author{Your Name}
+\affiliation{University of Auckland}
+\course{COURSE CODE -- Course Name}
+\professor{Instructor Name}
+\duedate{30 August 2025}
+
+% ---- 参考文献：APA 7（biblatex-apa）----
+\usepackage[style=apa,backend=biber,sortcites=true,sorting=nyt]{biblatex}
+\DeclareLanguageMapping{american}{american-apa}
+\addbibresource{refs.bib}
+
+\begin{document}
+\maketitle
+
+% ===== 正文开始：以下小节对应评分 Rubric =====
+\section{Introduction}
+% 简要背景与论题；可 120–150 词
+
+\section{Theoretical Lens (Week 5)}
+% 点名两篇阅读：Russell (1932); Breen (2019)，说明如何用它们做分析框架
+% 例如：As argued by \textcite{russell1932} ... ; See also \textcite{breen2019} ...
+
+\section{Reflection and Analysis}
+% 结合个人经历展开反身性分析（Reflexive）：识别并质疑自身假设
+% (Russell, 1932; Breen, 2019) 作为解释工具
+
+\section{Evaluation and Insights}
+% 关键领悟：从“看起来忙”到“清晰地创造”等
+
+\section{Action Plan}
+% 放你最终定稿的 4 条 SMART 学生场景行动（中英稿里已有）
+% 示例：Daily 60–90-minute "leisure-to-create" block ... \parencite{russell1932}
+% Three-freedoms filter ... \parencite{breen2019}
+
+\section{Conclusion}
+% 回扣论题与未来路径
+
+% ---- 参考文献（自动按 APA 7 排版）----
+\printbibliography
+
+\end{document}
